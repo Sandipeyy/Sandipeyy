@@ -179,8 +179,6 @@ Self-hosted website and API monitoring with a dashboard, CLI, and REST API.
 
 <br />
 
-<img src="assets/pikahello.gif" width="170" alt="Pikachu waving hello" />
-
 ### Keep learning. Keep building. Keep moving forward.
 
 </div>
